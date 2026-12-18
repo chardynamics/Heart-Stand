@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "heart") (type "KiCad") (uri "/Users/charlesduong/Documents/Heart Stand") (options "") (descr ""))
+)
