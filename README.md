@@ -1,5 +1,6 @@
 # Heart Board
-![IMG_7833](https://cdn.hackclub.com/01a28712-95fc-7162-a71e-45e8fdd0fc24/Screenshot%202026-12-17%20at%209.54.03%E2%80%AFPM.png)
+<img width="330" alt="center pcb view" src="https://cdn.hackclub.com/01a28712-95fc-7162-a71e-45e8fdd0fc24/Screenshot%202026-12-17%20at%209.54.03%E2%80%AFPM.png" />
+<img width="330" alt="center pcb top view" src="https://cdn.hackclub.com/01a2a08d-e8fd-72f1-bcc7-9d35d691a5af/Screenshot%202026-12-22%20at%208.39.25%E2%80%AFPM.png" />
 
 
 This is a simple blinking LED heart PCB with a 555 timer circuit for my girlfriend. <br/>
