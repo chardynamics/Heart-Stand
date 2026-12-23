@@ -35,7 +35,7 @@ TBD
 | 1K Resistor | Resistor | $1.15 | Aliexpress |
 | 330 Resistor | Resistor | $1.111 | Aliexpress |
 | 3D Printer | Prints the stand | Free | School |
-| Soldering Iron | Assembles components onto PCB | Owned |  |
-| M3 Screws (6mm, 10mm) | Allows for PCBs to be attached to the case | Owned |  |
+| M3 Screws (6mm, 10mm) | Allows for PCBs to be attached to the case | $2.59 | Aliexpress |
+| M3 Threaded inserts | Allows 3d prints to have threads | $2.38 | Aliexpress |
 | ------------- | ------------- | ------------- | ------------- |
 | JLCPCB: $5.30 | Aliexpress: $22.97 |  **Total (tax + shipping): $28.27** |
